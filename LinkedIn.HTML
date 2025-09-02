@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Texto Aprimorado para LinkedIn</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 800px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: #0066cc;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 30px;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        .section h2 {
+            color: #0066cc;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        
+        .original-text {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            border-left: 4px solid #ccc;
+        }
+        
+        .improved-text {
+            background: #f0f7ff;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            border-left: 4px solid #0066cc;
+        }
+        
+        .text-box {
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        
+        .tips {
+            background: #fff4e6;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #ff9900;
+        }
+        
+        .tips h3 {
+            color: #ff9900;
+            margin-bottom: 15px;
+        }
+        
+        .tips ul {
+            padding-left: 20px;
+        }
+        
+        .tips li {
+            margin-bottom: 10px;
+        }
+        
+        .copy-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background: #0066cc;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+        }
+        
+        .copy-btn:hover {
+            background: #0052a3;
+        }
+        
+        .notification {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 8px;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            pointer-events: none;
+        }
+        
+        .notification.show {
+            opacity: 1;
+        }
+        
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 1.5rem;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>LinkedIn</h1>
+            <p>Versão profissional para seu perfil</p>
+        </div>
+        
+        <div class="content">
+            <div class="section">
+                <h2>Seu Texto Original</h2>
+                <div class="original-text">
+                    <div class="text-box">
+                        <p>"Estou apto para trabalhar e seguir ordens de meus superiores. Sou dedicado, esforçado e irei ajudar a agregar valor a sua empresa."</p>
+                    </div>
+                </div>
+                
+                <h2>Texto Aprimorado</h2>
+                <div class="improved-text">
+                    <div class="text-box">
+                        <p>Profissional dedicado e orientado para resultados, com forte capacidade de execução e comprometimento com a excelência. Busco oportunidades para contribuir com minhas habilidades, agregando valor significativo aos objetivos organizacionais através de trabalho em equipe, proatividade e aderência às diretrizes estabelecidas pela liderança.</p>
+                    </div>
+                    <button class="copy-btn" id="copy-btn-1">Copiar Texto</button>
+                </div>
+            </div>
+            
+            <div class="section">
+                <h2>Alternativas Adicionais</h2>
+                
+                <h3>Opção 2 (ênfase em colaboração)</h3>
+                <div class="improved-text">
+                    <div class="text-box">
+                        <p>Profissional com perfil colaborativo e focado no alcance de metas coletivas. Reconheço a importância do alinhamento com a liderança e da execução disciplinada de diretrizes, sempre com comprometimento em superar expectativas. Minha dedicação e esforço contínuo são orientados para entregar resultados tangíveis e agregar valor sustentável à organização.</p>
+                    </div>
+                    <button class="copy-btn" id="copy-btn-2">Copiar Texto</button>
+                </div>
+                
+                <h3>Opção 3 (ênfase em proatividade)</h3>
+                <div class="improved-text">
+                    <div class="text-box">
+                        <p>Profissional dedicado e proativo, com excelente capacidade de adaptação e aprendizado contínuo. Além de seguir orientações da liderança com precisão, busco compreender os objetivos estratégicos para contribuir de forma mais efetiva. Comprometido em agregar valor através de meu trabalho ético, esforço consistente e foco nos resultados organizacionais.</p>
+                    </div>
+                    <button class="copy-btn" id="copy-btn-3">Copiar Texto</button>
+                </div>
+            </div>
+            
+            <div class="tips">
+                <h3>Dicas para seu perfil no LinkedIn</h3>
+                <ul>
+                    <li>Use palavras-chave relevantes para sua área de atuação</li>
+                    <li>Mencione habilidades específicas e mensuráveis</li>
+                    <li>Inclua conquistas profissionais com resultados concretos</li>
+                    <li>Mantenha um tom profissional mas acessível</li>
+                    <li>Personalize de acordo com as empresas que deseja atrair</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <div class="notification" id="notification">
+        Texto copiado para a área de transferência!
+    </div>
+
+    <script>
+        // Função para copiar texto
+        function setupCopyButton(buttonId, text) {
+            const button = document.getElementById(buttonId);
+            const notification = document.getElementById('notification');
+            
+            button.addEventListener('click', () => {
+                navigator.clipboard.writeText(text).then(() => {
+                    // Mostrar notificação
+                    notification.textContent = 'Texto copiado para a área de transferência!';
+                    notification.classList.add('show');
+                    
+                    // Esconder notificação após 2 segundos
+                    setTimeout(() => {
+                        notification.classList.remove('show');
+                    }, 2000);
+                });
+            });
+        }
+        
+        // Textos para copiar
+        const text1 = "Profissional dedicado e orientado para resultados, com forte capacidade de execução e comprometimento com a excelência. Busco oportunidades para contribuir com minhas habilidades, agregando valor significativo aos objetivos organizacionais através de trabalho em equipe, proatividade e aderência às diretrizes estabelecidas pela liderança.";
+        
+        const text2 = "Profissional com perfil colaborativo e focado no alcance de metas coletivas. Reconheço a importância do alinhamento com a liderança e da execução disciplinada de diretrizes, sempre com comprometimento em superar expectativas. Minha dedicação e esforço contínuo são orientados para entregar resultados tangíveis e agregar valor sustentável à organização.";
+        
+        const text3 = "Profissional dedicado e proativo, com excelente capacidade de adaptação e aprendizado contínuo. Além de seguir orientações da liderança com precisão, busco compreender os objetivos estratégicos para contribuir de forma mais efetiva. Comprometido em agregar valor através de meu trabalho ético, esforço consistente e foco nos resultados organizacionais.";
+        
+        // Configurar botões
+        setupCopyButton('copy-btn-1', text1);
+        setupCopyButton('copy-btn-2', text2);
+        setupCopyButton('copy-btn-3', text3);
+    </script>
+</body>
+</html>
